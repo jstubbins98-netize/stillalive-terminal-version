@@ -1,11 +1,11 @@
 # Still Alive — Python / 8-bit MIDI
 
-A Python port of the supplied **STILLALI.BAS**, originally created by
+A Python port of **STILLALI.BAS**, originally created by
 **Hudson Green (HUDSONGREEN.COM)**. It preserves the original 80-column
 layout, text, typewriter routines, credit sequence, page clears, caret,
 and all ten ASCII illustrations.
 
-The original QBASIC melody is **not played**. Instead, the supplied
+The original QBASIC melody is **not played**. Instead, the
 **Portal – Still Alive MIDI** is rendered as polyphonic square-wave
 audio, with MIDI note lengths, velocities and tempo changes preserved.
 No soundfont, piano synthesizer, MIDI hardware or internet connection is needed.
